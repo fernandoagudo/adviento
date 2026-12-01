@@ -53,8 +53,8 @@
     "category": "juguetes",
     "categoryLabel": "jugar",
     "audience": "ninos",
-    "price": 28.31,
-    "priceDisplay": "28,31 €",
+    "price": 29.95,
+    "priceDisplay": "29,95 €",
     "imageUrl": "https://m.media-amazon.com/images/I/81fZqNdl9jL._AC_SL1500_.jpg",
     "tags": [
       "juguetes",
@@ -77,8 +77,8 @@
     "category": "manualidades",
     "categoryLabel": "Crear y hacer",
     "audience": "ninos",
-    "price": 14.99,
-    "priceDisplay": "14,99 €",
+    "price": 19.99,
+    "priceDisplay": "19,99 €",
     "imageUrl": "https://m.media-amazon.com/images/I/818tTShGHIL._AC_SL1500_.jpg",
     "tags": [
       "manualidades",
